@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
 /* ==========================================================================
    СИСТЕМА ДИЗАЙНА («СВОБОДА» И ДОРОГОЙ МИНИМАЛИЗМ)
    Строго по правилам landing-skill:
@@ -796,6 +798,25 @@ button {
   color: #FFFFFF;
 }
 
+.card-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-ghost-code {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-light);
+  color: var(--text-secondary);
+}
+
+.btn-ghost-code:hover {
+  background-color: var(--text-primary);
+  border-color: var(--text-primary);
+  color: #FFFFFF;
+}
+
 /* ==========================================================================
    СЕКЦИЯ «МОЙ ПОДХОД» (APPROACH)
    ========================================================================== */
@@ -961,17 +982,23 @@ button {
   display: flex;
   align-items: center;
   gap: 16px;
+  font-weight: 500;
 }
 
-.footer-placeholder-note {
-  display: inline-flex;
+.footer-right {
+  display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 3px 8px;
-  background: var(--bg-muted);
-  border-radius: 4px;
-  font-size: 0.75rem;
-  color: var(--text-secondary);
+  gap: 12px;
+}
+
+.footer-legal-note {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-light);
+  font-size: 0.78rem;
+  color: var(--text-light);
+  line-height: 1.55;
+  text-align: center;
 }
 
 /* ==========================================================================
