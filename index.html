@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Александр — Портфолио разработчика | Сайты и Telegram-боты</title>
-  <meta name="description" content="Разработка адаптивных сайтов и практичных Telegram-ботов на Python и JavaScript. Александр — чистый код, решение рутинных задач и стабильный результат.">
+  <title>@dalhiHadjar — Портфолио разработчика | Сайты и Telegram-боты</title>
+  <meta name="description" content="Разработка адаптивных сайтов и практичных Telegram-ботов на Python и JavaScript. Чистый код, решение рутинных задач и стабильный результат.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Александр — Разработка сайтов и Telegram-ботов">
+  <meta property="og:title" content="@dalhiHadjar — Разработка сайтов и Telegram-ботов">
   <meta property="og:description" content="Разработка понятных веб-интерфейсов и практичных Telegram-ботов для автоматизации задач.">
   <meta property="og:type" content="website">
 
@@ -16,16 +16,16 @@
 
   <!-- Шрифты: Manrope (кириллица, современный геометрический гротеск) подключен через styles.css -->
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261125-2">
 </head>
 <body>
 
   <!-- Навигация -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="#hero" class="logo" aria-label="На главную">
+      <a href="https://t.me/dalhiHadjar" target="_blank" rel="noopener noreferrer" class="logo" aria-label="Telegram @dalhiHadjar">
         <span class="logo-dot"></span>
-        <span>Александр</span>
+        <span>@dalhiHadjar</span>
       </a>
 
       <nav aria-label="Основное меню">
@@ -51,11 +51,6 @@
     <section class="hero-section" id="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="status-badge">
-            <span class="status-pulse"></span>
-            <span>Свободен для новых проектов</span>
-          </div>
-
           <h1 class="hero-title">
             Создаю сайты и&nbsp;ботов, которые <span class="highlight">освобождают время</span> и&nbsp;работают на&nbsp;вас
           </h1>
@@ -86,36 +81,168 @@
           </div>
         </div>
 
-        <!-- Портрет разработчика с «дышащей» геометрией -->
+        <!-- Интерактивное превью ботов и сайтов -->
         <div class="hero-visual">
-          <div class="avatar-wrapper">
-            <div class="avatar-card">
-              <div class="avatar-frame">
-                <img src="avatar.jpg" alt="Александр — разработчик Python и Fullstack" class="avatar-photo" width="633" height="684">
+          <div class="demo-widget">
+            <!-- Вкладки: «Telegram-бот» и «Веб-сайт» -->
+            <div class="demo-tabs" role="tablist" aria-label="Примеры реализованных решений">
+              <button
+                type="button"
+                role="tab"
+                id="demo-tab-bot"
+                aria-selected="true"
+                tabindex="0"
+                class="demo-tab-btn"
+                data-demo-tab="bot"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Telegram-бот</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="demo-tab-site"
+                aria-selected="false"
+                tabindex="-1"
+                class="demo-tab-btn"
+                data-demo-tab="site"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                </svg>
+                <span>Веб-сайт</span>
+              </button>
+            </div>
+
+            <!-- Панель 1: Живой диалог с ботом -->
+            <div role="tabpanel" id="demo-panel-bot" aria-labelledby="demo-tab-bot" class="demo-panel">
+              <div class="demo-panel-inner">
+                <div class="tg-chat-header">
+                  <div class="tg-bot-identity">
+                    <div class="tg-bot-avatar" aria-hidden="true" id="tg-bot-initials">QN</div>
+                    <div class="tg-bot-meta">
+                      <span class="tg-bot-name" id="tg-bot-name">@QNutriAIbot</span>
+                      <span class="tg-bot-status" id="tg-bot-status">
+                        <span class="tg-status-dot" aria-hidden="true"></span>
+                        <span id="tg-bot-status-text">онлайн</span>
+                      </span>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    id="tg-playback-btn"
+                    class="tg-playback-btn"
+                    aria-label="Пауза автопоказа диалога"
+                  >
+                    <svg id="tg-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+                      <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+                    </svg>
+                    <svg id="tg-icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                    </svg>
+                    <span id="tg-playback-label">Пауза</span>
+                  </button>
+                </div>
+
+                <div class="tg-chat-feed" id="tg-chat-feed" aria-live="off">
+                  <div class="tg-msg tg-msg-out">
+                    <div class="tg-bubble">
+                      <p>2 яйца и тост с авокадо</p>
+                      <span class="tg-msg-meta">19:42 <span class="tg-checks" aria-hidden="true">✓✓</span></span>
+                    </div>
+                  </div>
+                  <div class="tg-msg tg-msg-in">
+                    <div class="tg-bubble">
+                      <p class="tg-reply-title">Готово · ~340 ккал</p>
+                      <p class="tg-reply-details">Б: 18 г · Ж: 21 г · У: 19 г — добавлено в дневник питания.</p>
+                      <span class="tg-msg-meta">19:42</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tg-prompts" role="group" aria-label="Сценарии работы бота">
+                  <button type="button" class="tg-prompt-btn active" data-scenario="qnutri-food">
+                    КБЖУ по тексту
+                  </button>
+                  <button type="button" class="tg-prompt-btn" data-scenario="qnutri-water">
+                    Учёт воды
+                  </button>
+                  <button type="button" class="tg-prompt-btn" data-scenario="taskqueue">
+                    Заявка (TaskQueue)
+                  </button>
+                </div>
+
+                <div class="demo-panel-footer">
+                  <span class="demo-footer-note" id="tg-footer-note">Python · aiogram 3 · ~3–5 сек</span>
+                  <a
+                    href="https://t.me/QNutriAIbot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="demo-launch-link"
+                    id="tg-launch-link"
+                  >
+                    <span id="tg-launch-label">Запустить @QNutriAIbot</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
               </div>
             </div>
 
-            <!-- Легкие парящие бейджи специализации -->
-            <div class="floating-pill-bot">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
-                <circle cx="12" cy="5" r="2"></circle>
-                <path d="M12 7v4"></path>
-                <line x1="8" y1="16" x2="8" y2="16"></line>
-                <line x1="16" y1="16" x2="16" y2="16"></line>
-              </svg>
-              <span>Telegram &amp; AI Bots</span>
-            </div>
-            <div class="floating-pill-site">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-              </svg>
-              <span>Web &amp; Automation</span>
-            </div>
-            <div class="avatar-floating-tag">
-              <span>Fullstack &amp; Bot Developer</span>
+            <!-- Панель 2: Запущенные веб-сайты -->
+            <div role="tabpanel" id="demo-panel-site" aria-labelledby="demo-tab-site" class="demo-panel" hidden="until-found">
+              <div class="demo-panel-inner">
+                <div class="site-preview-bar">
+                  <div class="site-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="site-address">Live на VPS · Nginx</div>
+                </div>
+
+                <div class="site-preview-body">
+                  <div class="site-card-item">
+                    <div class="site-card-head">
+                      <span class="site-card-name">Оникс Dent</span>
+                      <span class="site-card-badge">Онлайн</span>
+                    </div>
+                    <p class="site-card-desc">Сайт стоматологической клиники с прайсом, калькулятором услуг и формой записи.</p>
+                    <div class="site-card-foot">
+                      <span class="site-card-stat">Загрузка &lt; 0.5 с · от 360 px</span>
+                      <a href="http://45.83.24.124:8081" target="_blank" rel="noopener noreferrer" class="demo-launch-link">
+                        <span>Открыть Оникс Dent</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="site-card-item">
+                    <div class="site-card-head">
+                      <span class="site-card-name">Quetheon Fit</span>
+                      <span class="site-card-badge">Онлайн</span>
+                    </div>
+                    <p class="site-card-desc">Промо-сайт фитнес-клуба 1340 м² с выбором тарифов и записью на тренировку.</p>
+                    <div class="site-card-foot">
+                      <span class="site-card-stat">от 360 px · 60 FPS</span>
+                      <a href="http://45.83.24.124:8082" target="_blank" rel="noopener noreferrer" class="demo-launch-link">
+                        <span>Открыть Quetheon Fit</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -251,7 +378,7 @@
   </footer>
 
   <!-- Скрипты: изолированная база данных + логика интерфейса -->
-  <script src="projects.js"></script>
-  <script src="main.js"></script>
+  <script src="projects.js?v=20261125-2"></script>
+  <script src="main.js?v=20261125-2"></script>
 </body>
 </html>
